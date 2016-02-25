@@ -2,6 +2,7 @@
 
 ### People pages 
 [[Dylan]]
+[[David]]
 
 ### Projects pages
 [[SAGE2]]  

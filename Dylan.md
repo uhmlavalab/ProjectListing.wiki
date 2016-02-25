@@ -5,5 +5,3 @@ Working on
 
 Periodically Doing tests on
 [[CreaTable]]
-
-Most recent CreaTable test is [still-image stereoscopics](https://github.com/uhmlavalab/CreaTable/tree/master/javascript/Interleave).

@@ -1,7 +1,7 @@
+Fall 2015
+Open Data Visualizator Final MS. Project:https://github.com/whatwehaveunlearned/visualizator 
 Fall 2016 
 
-Currently working on:
-
-NetSage Project: https://github.com/whatwehaveunlearned/visualizator
+NetSage Project: https://github.com/whatwehaveunlearned/NetSageViz
 
 Articulate Project: Todo Link Code with Bitbucket repository. Jillian's Code?

@@ -1,7 +1,10 @@
-##Fall 2015
+##Fall 2016
+Google Glass development: https://github.com/whatwehaveunlearned/FirstGlass
+
+##Spring 2015
 Open Data Visualizator Final MS. Project:https://github.com/whatwehaveunlearned/visualizator 
 
-##Fall 2016 
+##Spring 2016 
 
 NetSage Project: https://github.com/whatwehaveunlearned/NetSageViz
 

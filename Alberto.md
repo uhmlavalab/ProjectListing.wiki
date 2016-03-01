@@ -2,7 +2,7 @@
 Google Glass development: https://github.com/whatwehaveunlearned/FirstGlass
 
 ##Spring 2015
-Open Data Visualizator Final MS. Project:https://github.com/whatwehaveunlearned/visualizator 
+Open Data Visualizator Final MS. Project: https://github.com/whatwehaveunlearned/visualizator 
 
 ##Spring 2016 
 

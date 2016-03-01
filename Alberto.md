@@ -1,4 +1,4 @@
-##Fall 2016
+##Fall 2015
 Google Glass development: https://github.com/whatwehaveunlearned/FirstGlass
 
 ##Spring 2015
